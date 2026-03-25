@@ -1,0 +1,12 @@
+# Generated certificates
+/opt/certs/
+*.crt
+*.key
+*.csr
+*.srl
+
+# Local overrides / secrets
+config.env.local
+*.bak
+*.swp
+.DS_Store
